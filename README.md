@@ -29,7 +29,7 @@ manage_data.json
 
 1. Clone the repository
 
-git clone https://github.com/yourusername/School-Management-System.git
+git clone https://github.com/F1-sourav/School-Management-System.git
 
 2. Run
 
